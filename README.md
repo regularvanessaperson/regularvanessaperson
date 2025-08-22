@@ -5,4 +5,3 @@ I learned to code during the pandemic and I haven't stopped since. I worked at G
 - 🔭 I’m currently working on updating my projects
 - 😄 Pronouns: She/Her
 - 🐶 Pet mom to Boba and Chai
-- 
